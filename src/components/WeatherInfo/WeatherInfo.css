@@ -1,0 +1,43 @@
+.tempText{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.MaxMinTemp{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.nameCity{
+    font-weight: 600;
+    font-size: 30px;
+}
+
+.tempTextMain{
+    font-weight:700;
+    font-size: 90px;
+    margin: 40px;
+}
+
+.weatherMain{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items:center;
+    background-color: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(7px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+    width: 25%;
+    height: 400px;
+    min-width: 300px;
+    border-radius: 40px;
+    color: black;
+}
+
+.mainIncon{
+    margin: 5px;
+}

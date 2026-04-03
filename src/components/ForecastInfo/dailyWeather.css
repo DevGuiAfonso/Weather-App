@@ -1,0 +1,46 @@
+.carousel-container {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 10px;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.carousel-item {
+  flex: 0 0 120px;
+  height: 140px;
+  background-color: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(6px);
+  border-radius: 20px;
+
+  color: rgb(0, 0, 0);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+
+  font-size: 13px;
+
+  scroll-snap-align: start;
+}
+
+.carousel-item img {
+  width: 45px;
+  height: 45px;
+}
+
+.carousel-item p {
+  margin: 0;
+}
+
+.carousel-container::-webkit-scrollbar {
+  height: 6px;
+}
+
+.carousel-container::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
